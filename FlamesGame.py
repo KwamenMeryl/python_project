@@ -25,11 +25,24 @@ for letter in name1:
 
 n = len(name1) + len(name2)
 
-flames = ["Friends", "Lovers", "Affection", "Marriage", "Enemies", "Siblings"]
+flames = ["F", "L", "A", "M", "E", "S"]
 
-buffer = list(flames)
-if n<=6:
-    print(buffer[n-1])
-else:
-    n = n%6
-    print(buffer[n])
+# Delete a letter every count of n
+counter = 0
+
+while len(flames) > 1:
+    counter = (counter + n - 1) % len(flames)
+    flames.pop(counter)
+
+resultat = flames[0]
+
+relations = {
+    "F": "Friends",
+    "L": "Lovers",
+    "A": "Affection",
+    "M": "Marriage",
+    "E": "Enemies",
+    "S": "Siblings"
+}
+
+print(f"Résultat : Relationship status- {relations[resultat]}")
