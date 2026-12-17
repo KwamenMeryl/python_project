@@ -7,6 +7,10 @@ def countdown(t):
         print("{:02d}:{:02d}".format(mins, secs), end="\r")
         time.sleep(1)
         t -= 1
+    if(t==0):
+        print("Fire in the hole!!")
+    else:
+        print("The time has to be a positive number!")
 
 
 if __name__ == "__main__":
