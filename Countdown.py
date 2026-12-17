@@ -12,5 +12,5 @@ def countdown(t):
 
 
 if __name__ == "__main__":
-    duree = int(input("Entrez la durée en secondes : "))
-    countdown(duree)
+    length = int(input("Enter the time in seconds : "))
+    countdown(length)
